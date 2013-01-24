@@ -40,4 +40,5 @@ You can set a black list of terms the plugin should remove from the breadcrumb n
 
     set(breadcrumbBlackList="string,string,string");
 
+<hr>
 Next: [Automatic usage](wiki/Breadcrumb:-Automatic-usage)
