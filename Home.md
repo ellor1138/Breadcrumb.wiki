@@ -10,13 +10,14 @@ This plugin offer a complete solution to add a breadcrumb trail navigation to yo
 * Can be use in conjunction with the <a href="https://github.com/ellor1138/Localizator" target="_blank">Localizator</a> plugin, to add localization (translation) capabilities.
 
 ## Table of content
-* [Configurations](wiki/configurations)
 * Breadcrumb
    * [Installation](wiki/breadcrumb_install)
+   * [Configuration](wiki/breadcrumb_config)
    * [Automatic usage](wiki/breadcrumb_auto)
    * [Manual usage](wiki/breadcrumb_manual)
    * [ptions](wiki/breadcrumb_options)
 * Page Title feature
    * [Installation](wiki/pagetitle_auto)
+   * [Configuration](wiki/pagetitle_config)
    * [Automatic usage](wiki/pagetitle_auto)
    * [Manual usage](wiki/pagetitle_manual)
