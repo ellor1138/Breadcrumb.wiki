@@ -39,3 +39,5 @@ The separator to be used with the breadcrumb trail navigation. (Default: "&lt;sp
 You can set a black list of terms the plugin should remove from the breadcrumb navigation list. (Default: "")
 
     set(breadcrumbBlackList="string,string,string");
+
+Next: [Automatic usage](wiki/Breadcrumb:-Automatic-usage)
