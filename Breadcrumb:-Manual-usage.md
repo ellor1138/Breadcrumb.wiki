@@ -20,4 +20,4 @@ If you use the breadcrumbPrefix() feature, the same code will render a breadcrum
 <a href="">Home</a> / <a href="">Projects</a> / <a href="">Type</a> / <a href="">Web</a> / Web
 
 <hr>
-Next: [Options](wiki/Breadcrumb:-Options)
+Next: [Options](../wiki/Breadcrumb:-Options)
