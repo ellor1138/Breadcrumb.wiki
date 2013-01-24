@@ -12,4 +12,4 @@ Text prefix to be added to the page title. (Default: cgi.remote_addr)
 
 <hr>
 
-Next: [Automatic usage](wiki/Page-Title:-Automatic-usage)
+Next: [Automatic usage](../wiki/Page-Title:-Automatic-usage)
