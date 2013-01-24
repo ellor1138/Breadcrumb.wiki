@@ -9,3 +9,7 @@ To activate/deactivate the page title creation. (Default: true)
 Text prefix to be added to the page title. (Default: cgi.remote_addr)
 
     set(pageTitlePrefix="string");
+
+<hr>
+
+Next: [Automatic usage](wiki/Page-Title:-Automatic-usage)
