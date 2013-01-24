@@ -5,3 +5,5 @@ In the init block of your controllers, simply add the filters() function.
       }
 
 <b>Tips:</b> You could also put the filters() function in the init block of Controller.cfc and use the super.init() call in your other controllers.
+
+Next: [Manual usage](wiki/Breadcrumb:-Manual-usage)
