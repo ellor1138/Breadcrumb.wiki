@@ -2,4 +2,4 @@ The page title is generated from the createBreadcrumbAndTitle() function. If you
 
 <hr>
 
-Next: [Manual usage](wiki/Page-Title:-Manual-usage)
+Next: [Manual usage](../wiki/Page-Title:-Manual-usage)
