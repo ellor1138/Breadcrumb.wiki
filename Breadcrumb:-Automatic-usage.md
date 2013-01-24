@@ -8,4 +8,4 @@ In the init block of your controllers, simply add the filters() function.
 
 <hr>
 
-Next: [Manual usage](wiki/Breadcrumb:-Manual-usage)
+Next: [Manual usage](../wiki/Breadcrumb:-Manual-usage)
