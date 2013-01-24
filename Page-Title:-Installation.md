@@ -6,4 +6,4 @@ Add the includeContent() function in the &lt;title&gt; &lt;/title&gt; tag of you
 
 <hr>
 
-Next: [Configuration](wiki/Page-Title:-Configuration)
+Next: [Configuration](../wiki/Page-Title:-Configuration)
