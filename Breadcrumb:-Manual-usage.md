@@ -18,3 +18,6 @@ The plugin will render a breadcrumb trail navigation like this:
 If you use the breadcrumbPrefix() feature, the same code will render a breadcrumb trail navigation like this:
 
 <a href="">Home</a> / <a href="">Projects</a> / <a href="">Type</a> / <a href="">Web</a> / Web
+
+<hr>
+Next: [Options](wiki/Breadcrumb:-Options)
