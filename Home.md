@@ -1,7 +1,7 @@
 # Breadcrumb plugin
 This plugin offer a complete solution to add a breadcrumb trail navigation to your application.
 
-## Benefits of using Breadcrumb:
+## Benefits of using Breadcrumb
 * Automatically create a breadcrumb trail navigation based on your controller/action.
 * Manually build your breadcrumb trail navigation by passing an array of struct in your controller's action.
 * Exclude certain words from your breadcrumb trail navigation by creating a "black list".
