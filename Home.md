@@ -11,11 +11,11 @@ This plugin offer a complete solution to add a breadcrumb trail navigation to yo
 
 ## Table of content
 * Breadcrumb
-   * [Installation](wiki/breadcrumb_install)
-   * [Configuration](wiki/breadcrumb_config)
-   * [Automatic usage](wiki/breadcrumb_auto)
-   * [Manual usage](wiki/breadcrumb_manual)
-   * [ptions](wiki/breadcrumb_options)
+   * [Installation](wiki/Breadcrumb:-Installation)
+   * [Configuration](wiki/Breadcrumb:-Configuration)
+   * [Automatic usage](wiki/Breadcrumb:-Automatic-usage)
+   * [Manual usage](wiki/Breadcrumb:-Manual-usage)
+   * [Options](wiki/Breadcrumb:-Options)
 * Page Title feature
    * [Installation](wiki/pagetitle_auto)
    * [Configuration](wiki/pagetitle_config)
