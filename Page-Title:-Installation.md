@@ -3,3 +3,7 @@ Add the includeContent() function in the &lt;title&gt; &lt;/title&gt; tag of you
       <head>
          <title>#includeContent("pageTitle")#</title>
       </head>
+
+<hr>
+
+Next: [Configuration](wiki/Page-Title:-Configuration)
