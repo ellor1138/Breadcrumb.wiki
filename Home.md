@@ -21,3 +21,7 @@ This plugin offer a complete solution to add a breadcrumb trail navigation to yo
    * [Configuration](wiki/Page-Title:-Configuration)
    * [Automatic usage](wiki/Page-Title:-Automatic-usage)
    * [Manual usage](wiki/Page-Title:-Manual-usage)
+
+<hr>
+
+##### The breadcrumb plugin will render a breadcrumb trail navigation in the same format as the Bootstrap breadcrumb component <http://twitter.github.com/bootstrap/components.html#breadcrumbs>
