@@ -3,3 +3,5 @@ Add the includeContent() view helper function in your main layout.cfm file or vi
       <div>
          #includeContent("breadcrumb")#
       </div>
+
+Next : [Configuration](wiki/Breadcrumb:-Configuration)
