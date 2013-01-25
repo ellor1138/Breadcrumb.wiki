@@ -13,7 +13,7 @@ To add a prefix to the breadcrumb trail navigation. (Default: false)
 ### Breadcrumb prefix text
 The string to be used for the breadcrumb prefix. (Default: "Home")
 
-    set(breadcrumbPrefixText="string")
+    set(breadcrumbPrefixText="string");
 
 ### Breadcrumb prefix link
 The link to be used for the breadcrumb prefix. (Default: {route="home"})
@@ -23,7 +23,7 @@ The link to be used for the breadcrumb prefix. (Default: {route="home"})
 ### Breadcrumb prefix class
 The string to be used for the breadcrumb prefix class. (Default: "home")
 
-    set(breadcrumbPrefixClass="string")
+    set(breadcrumbPrefixClass="string");
 
 ### Breadcrumb class
 The class to be append to the &lt;ul&gt; tag of the breadcrumb trail navigation. (Default: "breadcrumb")
