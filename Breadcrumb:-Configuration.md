@@ -20,6 +20,11 @@ The link to be used for the breadcrumb prefix. (Default: {route="home"})
 
     set(breadcrumbPrefixLink="{route=' ', controller=' ', action=' '}");
 
+### Breadcrumb prefix class
+The string to be used for the breadcrumb prefix class. (Default: "home")
+
+    set(breadcrumbPrefixClass="string")
+
 ### Breadcrumb class
 The class to be append to the &lt;ul&gt; tag of the breadcrumb trail navigation. (Default: "breadcrumb")
 
@@ -39,6 +44,11 @@ The separator to be used with the breadcrumb trail navigation. (Default: "&lt;sp
 You can set a black list of terms the plugin should remove from the breadcrumb navigation list. (Default: "")
 
     set(breadcrumbBlackList="string,string,string");
+
+### Hide key
+You can hide the key from the breadcrumb trail navigation. (Default: false)
+
+    set(breadcrumbHideKey=boolean);
 
 <hr>
 Next: [Automatic usage](../wiki/Breadcrumb:-Automatic-usage)
