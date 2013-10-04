@@ -24,4 +24,4 @@ This plugin offer a complete solution to add a breadcrumb trail navigation to yo
 
 <hr>
 
-##### The breadcrumb plugin will render a breadcrumb trail navigation in the same format as the Bootstrap breadcrumb component <http://twitter.github.com/bootstrap/components.html#breadcrumbs>
+##### The breadcrumb plugin will render a breadcrumb trail navigation in the same format as the Bootstrap breadcrumb component <http://getbootstrap.com/components/#breadcrumbs>
