@@ -50,5 +50,20 @@ You can hide the key from the breadcrumb trail navigation. (Default: false)
 
     set(breadcrumbHideKey=boolean);
 
+### Label
+You can set a "label" to appear before the breadcrumb. (Default: false)
+
+    set(breadcrumbLabel=boolean);
+
+### Label text
+This the configuration to set the text (label) to appear before the breadcrumb. (Default: "You are here: ")
+
+    set(breadcrumbLabelText="string");
+
+### Label class
+This is the configuration to set the label class. (Default: "breadcrumb-label")
+
+    set(breadcrumbLabelClass="string");
+
 <hr>
 Next: [Automatic usage](../wiki/Breadcrumb:-Automatic-usage)
