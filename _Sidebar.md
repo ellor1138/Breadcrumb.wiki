@@ -4,8 +4,3 @@
    * [Automatic usage](wiki/Breadcrumb:-Automatic-usage)
    * [Manual usage](wiki/Breadcrumb:-Manual-usage)
    * [Options](wiki/Breadcrumb:-Options)
-* Page Title
-   * [Installation](wiki/Page-Title:-Installation)
-   * [Configuration](wiki/Page-Title:-Configuration)
-   * [Automatic usage](wiki/Page-Title:-Automatic-usage)
-   * [Manual usage](wiki/Page-Title:-Manual-usage)
